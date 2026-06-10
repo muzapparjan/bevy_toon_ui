@@ -2,8 +2,6 @@
 
 Flat, hard-edge UI primitives for Bevy — dark theme with colored outlines, gloss overlays, and reusable widgets.
 
-Ported from the UI layer of the `fatal_crossing` project into a standalone library.
-
 ## Quick Start
 
 ```toml
