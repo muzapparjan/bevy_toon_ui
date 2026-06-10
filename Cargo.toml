@@ -1,0 +1,9 @@
+[package]
+name = "bevy_toon_ui"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+bevy = { version = "0.18.1" }
+bevy_ui_widgets = "0.18.1"
